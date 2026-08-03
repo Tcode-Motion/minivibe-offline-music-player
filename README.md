@@ -1,6 +1,6 @@
 # MiniVibe: Offline Music Player
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0%20Arctic%20Stable-indigo.svg)](https://github.com/Tcode-Motion/minivibe-offline-music-player/releases)
+[![Release](https://img.shields.io/badge/Release-v1.0.1%20Stable-indigo.svg)](https://github.com/Tcode-Motion/minivibe-offline-music-player/releases)
 [![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B-green.svg)](https://developer.android.com)
 [![Website](https://img.shields.io/badge/Website-Live-blue.svg)](https://tcode-motion.github.io/minivibe-offline-music-player/)
 
@@ -22,8 +22,8 @@ MiniVibe is a modern, high-performance offline music player for Android built sp
 
 ## 📥 Direct Downloads & Release Artifacts
 
-- 📱 **Signed Release APK**: [MiniVibe-Music-v1.0.0-release.apk](MiniVibe-Music-v1.0.0-release.apk) (~10.6 MB)
-- 📦 **Google Play App Bundle (AAB)**: [MiniVibe-Music-v1.0.0-release.aab](MiniVibe-Music-v1.0.0-release.aab) (~19.5 MB)
+- 📱 **Signed Release APK**: [MiniVibe-Music-v1.0.1-release.apk](MiniVibe-Music-v1.0.1-release.apk) (~10.6 MB)
+- 📦 **Google Play App Bundle (AAB)**: [MiniVibe-Music-v1.0.1-release.aab](MiniVibe-Music-v1.0.1-release.aab) (~19.5 MB)
 
 ---
 
