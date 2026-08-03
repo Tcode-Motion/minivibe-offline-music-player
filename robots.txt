@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tcode-motion.github.io/minivibe-offline-music-player/sitemap.xml

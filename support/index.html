@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Center & Guides — MiniVibe: Offline Music Player</title>
+    <meta name="description" content="Get help with MiniVibe: How to scan music files, setup LRC lyrics, configure the 10-band equalizer, use crossfade, SAF backup & restore, and troubleshoot background playback.">
+    <link rel="canonical" href="https://tcode-motion.github.io/minivibe-music-website/support/">
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="container nav-container">
+            <a href="../index.html" class="nav-brand">
+                <img src="../assets/images/logo.png" alt="MiniVibe Logo">
+                <span>MiniVibe</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle Navigation" aria-expanded="false">☰</button>
+            <ul class="nav-links">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="../features/index.html" class="nav-link">Features</a></li>
+                <li><a href="../audio/index.html" class="nav-link">Audio Experience</a></li>
+                <li><a href="../screenshots/index.html" class="nav-link">Screenshots</a></li>
+                <li><a href="../releases/index.html" class="nav-link">Releases</a></li>
+                <li><a href="index.html" class="nav-link active">Support</a></li>
+                <li><a href="../faq/index.html" class="nav-link">FAQ</a></li>
+                <li><a href="../releases/index.html" class="btn btn-primary js-playstore-btn">Download App</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" style="padding: 140px 0 60px;">
+        <div class="container">
+            <h1 class="hero-title">Support & User Guides</h1>
+            <p class="hero-subtitle">Comprehensive documentation and step-by-step troubleshooting for MiniVibe Music.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Getting Started Guides</h2>
+            </div>
+            <div class="grid" style="margin-bottom: 4rem;">
+                <div class="card">
+                    <h3 class="card-title">1. Scanning Local Music</h3>
+                    <p class="card-desc">Grant audio media permissions when prompted. MiniVibe automatically scans your device storage via Android MediaStore and builds a local Room SQLite database index.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">2. Setting Up LRC Lyrics</h3>
+                    <p class="card-desc">Place your `.lrc` lyric file in the exact same folder as your audio file, with the exact same filename (e.g., <code>song.mp3</code> and <code>song.lrc</code>). MiniVibe automatically parses and syncs lines.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">3. Tuning 10-Band EQ & DSP</h3>
+                    <p class="card-desc">Open the Equalizer tab in Now Playing or Settings. Toggle EQ Master on, select presets or manually slide 10 frequency bands from -12dB to +12dB. Enable Bass Boost or Reverb as desired.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">4. SAF Backup & Restore</h3>
+                    <p class="card-desc">Navigate to Settings → Backup & Restore. Use <strong>Export File</strong> to save a JSON configuration file via Android Storage Access Framework, or <strong>Import File</strong> to restore your settings.</p>
+                </div>
+            </div>
+
+            <div class="section-header">
+                <h2 class="section-title">Troubleshooting Common Issues</h2>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3 class="card-title">Music Files Missing</h3>
+                    <p class="card-desc">Ensure audio media permissions are granted in Android Settings → Apps → MiniVibe → Permissions. Tap <strong>Rescan Library</strong> inside MiniVibe Settings.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Playback Stops in Background</h3>
+                    <p class="card-desc">Disable aggressive OEM battery optimization for MiniVibe in Android Settings → Battery → Battery Optimization → MiniVibe → Unrestricted.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Bluetooth Controls Responsive</h3>
+                    <p class="card-desc">MiniVibe uses standard Android MediaSession AVRCP keys. Ensure no competing media player app is overriding Bluetooth media button events.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>© <span class="js-year">2026</span> Tanmoy Majumder. All rights reserved.</p>
+                <p>MiniVibe: Offline Music Player (com.minivibe.music)</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

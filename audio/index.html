@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Experience & DSP Engine — MiniVibe</title>
+    <meta name="description" content="Detailed overview of MiniVibe's custom 10-band Biquad IIR Equalizer, Schroeder reverb, bass boost, dialogue enhancer, gapless playback, and peak limiter.">
+    <link rel="canonical" href="https://tcode-motion.github.io/minivibe-music-website/audio/">
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="container nav-container">
+            <a href="../index.html" class="nav-brand">
+                <img src="../assets/images/logo.png" alt="MiniVibe Logo">
+                <span>MiniVibe</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle Navigation" aria-expanded="false">☰</button>
+            <ul class="nav-links">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="../features/index.html" class="nav-link">Features</a></li>
+                <li><a href="index.html" class="nav-link active">Audio Experience</a></li>
+                <li><a href="../screenshots/index.html" class="nav-link">Screenshots</a></li>
+                <li><a href="../releases/index.html" class="nav-link">Releases</a></li>
+                <li><a href="../support/index.html" class="nav-link">Support</a></li>
+                <li><a href="../faq/index.html" class="nav-link">FAQ</a></li>
+                <li><a href="../releases/index.html" class="btn btn-primary js-playstore-btn">Download App</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" style="padding: 140px 0 60px;">
+        <div class="container">
+            <h1 class="hero-title">Precision Audio Architecture</h1>
+            <p class="hero-subtitle">MiniVibe includes a custom, hardware-independent 10-band Biquad IIR DSP pipeline that operates directly on 16-bit PCM audio streams.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="grid">
+                <div class="card">
+                    <h3 class="card-title">10-Band Biquad IIR Equalizer</h3>
+                    <p class="card-desc">Features 10 adjustable frequency bands (31Hz, 62Hz, 125Hz, 250Hz, 500Hz, 1kHz, 2kHz, 4kHz, 8kHz, 16kHz) with low-pass and high-pass shelving filters. Custom gain adjustments range from -12 dB to +12 dB.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Dynamic Bass Boost</h3>
+                    <p class="card-desc">Low-frequency resonant shelving algorithm enhances low-end punch without distorting midrange vocals or introducing muddy artifacts.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Dialogue / Vocal Enhancer</h3>
+                    <p class="card-desc">Midband peak filtering (1 kHz to 3 kHz) highlights vocal presence and spoken word clarity in acoustic and live recordings.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Schroeder Acoustic Reverb</h3>
+                    <p class="card-desc">Simulates natural room acoustic reflections using comb and all-pass delay filters to add spatial depth to headphone listening.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Lookahead Peak Limiter</h3>
+                    <p class="card-desc">Enforces a hard -1.0 dBFS ceiling across all audio output streams, preventing digital clipping and harmonic distortion at high gain settings.</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Gapless & Crossfade Engine</h3>
+                    <p class="card-desc">Dual ExoPlayer buffer swapping guarantees zero silence between continuous album tracks and customizable 1s–10s crossfading.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>© <span class="js-year">2026</span> Tanmoy Majumder. All rights reserved.</p>
+                <p>MiniVibe: Offline Music Player (com.minivibe.music)</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

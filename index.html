@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniVibe — Modern Offline Music Player for Android</title>
+    <meta name="description" content="MiniVibe is a modern offline music player for Android built for your local music collection, featuring a 10-band Biquad EQ, custom DSP, gapless playback, crossfade, and local LRC lyrics.">
+    <link rel="canonical" href="https://tcode-motion.github.io/minivibe-music-website/">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tcode-motion.github.io/minivibe-music-website/">
+    <meta property="og:title" content="MiniVibe: Offline Music Player">
+    <meta property="og:description" content="Your music. Your library. Your sound. High-performance offline local music workstation for Android.">
+    <meta property="og:image" content="https://tcode-motion.github.io/minivibe-music-website/assets/images/hero-mockup.png">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MiniVibe: Offline Music Player">
+    <meta name="twitter:description" content="High-performance offline local music player for Android with 10-band EQ and custom DSP.">
+    <meta name="twitter:image" content="https://tcode-motion.github.io/minivibe-music-website/assets/images/hero-mockup.png">
+
+    <!-- CSS & Scripts -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/main.js" defer></script>
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "MiniVibe: Offline Music Player",
+      "operatingSystem": "Android 7.0 and higher",
+      "applicationCategory": "MultimediaApplication",
+      "description": "High-performance offline music player for Android featuring 10-band Biquad IIR EQ, custom DSP audio engine, gapless playback, crossfade, and local LRC lyrics.",
+      "url": "https://tcode-motion.github.io/minivibe-music-website/",
+      "author": {
+        "@type": "Person",
+        "name": "Tanmoy Majumder",
+        "email": "majumdertanmoy510@gmail.com"
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-brand">
+                <img src="assets/images/logo.png" alt="MiniVibe Logo">
+                <span>MiniVibe</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle Navigation" aria-expanded="false">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="features/index.html" class="nav-link">Features</a></li>
+                <li><a href="audio/index.html" class="nav-link">Audio Experience</a></li>
+                <li><a href="screenshots/index.html" class="nav-link">Screenshots</a></li>
+                <li><a href="releases/index.html" class="nav-link">Releases</a></li>
+                <li><a href="support/index.html" class="nav-link">Support</a></li>
+                <li><a href="faq/index.html" class="nav-link">FAQ</a></li>
+                <li><a href="releases/index.html" class="btn btn-primary js-playstore-btn">Download App</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-badge">🎵 Local Music Workstation</div>
+            <h1 class="hero-title">Your Music. Your Library. Your Sound.</h1>
+            <p class="hero-subtitle">
+                MiniVibe is a modern offline music player built for your local audio collection. Experience custom 10-band Biquad DSP equalization, true gapless playback, configurable crossfade, and synced LRC lyrics.
+            </p>
+            <div class="hero-cta">
+                <a href="releases/index.html" class="btn btn-primary js-playstore-btn">Get MiniVibe on Google Play</a>
+                <a href="releases/index.html" class="btn btn-secondary">View Releases</a>
+            </div>
+            <div class="hero-mockup">
+                <img src="assets/images/hero-mockup.png" alt="MiniVibe Music Interface Showcase" loading="lazy">
+            </div>
+        </div>
+    </header>
+
+    <!-- Why MiniVibe Differentiator Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why MiniVibe?</h2>
+                <p class="section-subtitle">Designed specifically for listeners who demand complete control over their local audio files.</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-icon">🎛️</div>
+                    <h3 class="card-title">10-Band Biquad DSP</h3>
+                    <p class="card-desc">Hardware-independent 16-bit PCM audio filtering with dynamic bass boost, voice enhancer, Schroeder reverb, and peak limiter.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">✈️</div>
+                    <h3 class="card-title">100% Offline Core</h3>
+                    <p class="card-desc">No streaming subscriptions or internet required to play your local music. MediaStore and Room SQLite keep your library instant.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">♾️</div>
+                    <h3 class="card-title">Gapless & Crossfade</h3>
+                    <p class="card-desc">Dual-ExoPlayer architecture enables zero-pause album transitions and smooth track crossfades from 1 to 10 seconds.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📜</div>
+                    <h3 class="card-title">Local LRC Lyrics</h3>
+                    <p class="card-desc">Parse and sync local `.lrc` lyric files directly alongside your music files without online service dependencies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-brand">
+                        <img src="assets/images/logo.png" alt="MiniVibe Logo">
+                        <span>MiniVibe</span>
+                    </a>
+                    <p>A modern offline music player for your local music collection.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Product</h4>
+                    <ul class="footer-links">
+                        <li><a href="features/index.html">Features</a></li>
+                        <li><a href="audio/index.html">Audio Engine</a></li>
+                        <li><a href="screenshots/index.html">Screenshots</a></li>
+                        <li><a href="releases/index.html">Releases</a></li>
+                        <li><a href="changelog/index.html">Changelog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="support/index.html">Support Center</a></li>
+                        <li><a href="faq/index.html">FAQ</a></li>
+                        <li><a href="contact/index.html">Contact Developer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="privacy/index.html">Privacy Policy</a></li>
+                        <li><a href="terms/index.html">Terms of Service</a></li>
+                        <li><a href="app-ads.txt">app-ads.txt</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Repository</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="js-github-repo-link" target="_blank" rel="noopener">GitHub Project</a></li>
+                        <li><a href="#" class="js-github-releases-link" target="_blank" rel="noopener">GitHub Releases</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span class="js-year">2026</span> Tanmoy Majumder. All rights reserved.</p>
+                <p>MiniVibe: Offline Music Player (com.minivibe.music)</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
