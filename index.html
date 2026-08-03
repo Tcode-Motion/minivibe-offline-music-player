@@ -68,17 +68,17 @@
     <!-- Hero Section -->
     <header class="hero">
         <div class="container">
-            <div class="hero-badge">🎵 Local Music Workstation</div>
+            <div class="hero-badge">🎵 Pure Offline Local Music Workstation</div>
             <h1 class="hero-title">Your Music. Your Library. Your Sound.</h1>
             <p class="hero-subtitle">
-                MiniVibe is a modern offline music player built for your local audio collection. Experience custom 10-band Biquad DSP equalization, true gapless playback, configurable crossfade, and synced LRC lyrics.
+                MiniVibe is a modern, high-performance offline music player built for Android. Featuring hardware-independent 10-band Biquad IIR EQ filtering, custom DSP audio processing, true gapless playback, 1s–10s crossfading, and real-time synchronized LRC lyrics.
             </p>
             <div class="hero-cta">
-                <a href="releases/index.html" class="btn btn-primary js-playstore-btn">Get MiniVibe on Google Play</a>
-                <a href="releases/index.html" class="btn btn-secondary">View Releases</a>
+                <a href="MiniVibe-Music-v1.0.1-release.apk" class="btn btn-primary" download>Download Release APK (v1.0.1)</a>
+                <a href="releases/index.html" class="btn btn-secondary">Explore All Releases</a>
             </div>
-            <div class="hero-mockup">
-                <img src="assets/images/hero-mockup.png" alt="MiniVibe Music Interface Showcase" loading="lazy">
+            <div class="hero-mockup" style="margin-top: 2.5rem; text-align: center;">
+                <img src="assets/images/hero-mockup.png" alt="MiniVibe Music Interface Showcase" style="max-width: 850px; width: 100%; border-radius: 20px; box-shadow: 0 20px 50px rgba(99, 102, 241, 0.25); border: 1px solid var(--border-accent);" loading="lazy">
             </div>
         </div>
     </header>
@@ -88,18 +88,18 @@
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title">Why MiniVibe?</h2>
-                <p class="section-subtitle">Designed specifically for listeners who demand complete control over their local audio files.</p>
+                <p class="section-subtitle">Designed specifically for music lovers who demand uncompromising local audio quality and full privacy.</p>
             </div>
             <div class="grid">
                 <div class="card">
                     <div class="card-icon">🎛️</div>
                     <h3 class="card-title">10-Band Biquad DSP</h3>
-                    <p class="card-desc">Hardware-independent 16-bit PCM audio filtering with dynamic bass boost, voice enhancer, Schroeder reverb, and peak limiter.</p>
+                    <p class="card-desc">Hardware-independent 16-bit PCM audio filtering with dynamic bass boost, voice dialogue enhancer, Schroeder reverb, and peak limiter.</p>
                 </div>
                 <div class="card">
                     <div class="card-icon">✈️</div>
                     <h3 class="card-title">100% Offline Core</h3>
-                    <p class="card-desc">No streaming subscriptions or internet required to play your local music. MediaStore and Room SQLite keep your library instant.</p>
+                    <p class="card-desc">No streaming subscriptions or account required. MediaStore and Room SQLite database keep your local audio library instant.</p>
                 </div>
                 <div class="card">
                     <div class="card-icon">♾️</div>
@@ -108,9 +108,85 @@
                 </div>
                 <div class="card">
                     <div class="card-icon">📜</div>
-                    <h3 class="card-title">Local LRC Lyrics</h3>
-                    <p class="card-desc">Parse and sync local `.lrc` lyric files directly alongside your music files without online service dependencies.</p>
+                    <h3 class="card-title">Synced LRC Lyrics</h3>
+                    <p class="card-desc">Automatic detection and real-time karaoke highlighting of local `.lrc` lyric files, plus interactive LRCLIB online lookup.</p>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Screenshots & Interface Showcase Gallery -->
+    <section class="section" style="background: rgba(255, 255, 255, 0.02); border-top: 1px solid var(--border-dark); border-bottom: 1px solid var(--border-dark);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">App Interface & Features Showcase</h2>
+                <p class="section-subtitle">Crafted with modern Jetpack Compose Material3, glassmorphic themes, and dynamic ambient glow aesthetics.</p>
+            </div>
+
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem;">
+                <div class="card" style="padding: 1rem; text-align: center;">
+                    <img src="assets/images/now-playing-lyrics.png" alt="Now Playing & Synced Lyrics" style="width: 100%; border-radius: 12px; border: 1px solid var(--border-dark); margin-bottom: 1rem; transition: transform 0.3s ease;" loading="lazy">
+                    <h3 class="card-title" style="font-size: 1.1rem; margin-bottom: 0.4rem;">Now Playing & Synced Lyrics</h3>
+                    <p class="card-desc" style="font-size: 0.9rem;">Real-time karaoke line highlighting, romanization, and online LRCLIB search.</p>
+                </div>
+
+                <div class="card" style="padding: 1rem; text-align: center;">
+                    <img src="assets/images/equalizer-dsp.png" alt="10-Band Equalizer & DSP Studio" style="width: 100%; border-radius: 12px; border: 1px solid var(--border-dark); margin-bottom: 1rem; transition: transform 0.3s ease;" loading="lazy">
+                    <h3 class="card-title" style="font-size: 1.1rem; margin-bottom: 0.4rem;">10-Band Biquad DSP Studio</h3>
+                    <p class="card-desc" style="font-size: 0.9rem;">Shelving filters (-12dB to +12dB), Bass Boost, Dialogue Enhancer, and Reverb presets.</p>
+                </div>
+
+                <div class="card" style="padding: 1rem; text-align: center;">
+                    <img src="assets/images/library-folders.png" alt="MediaStore Library & Folder Explorer" style="width: 100%; border-radius: 12px; border: 1px solid var(--border-dark); margin-bottom: 1rem; transition: transform 0.3s ease;" loading="lazy">
+                    <h3 class="card-title" style="font-size: 1.1rem; margin-bottom: 0.4rem;">Library & Directory Tree</h3>
+                    <p class="card-desc" style="font-size: 0.9rem;">Instant MediaStore scanning, album views, artist sorting, and custom folder navigation.</p>
+                </div>
+
+                <div class="card" style="padding: 1rem; text-align: center;">
+                    <img src="assets/images/playlists-queue.png" alt="Smart Playlists & Playback Queue" style="width: 100%; border-radius: 12px; border: 1px solid var(--border-dark); margin-bottom: 1rem; transition: transform 0.3s ease;" loading="lazy">
+                    <h3 class="card-title" style="font-size: 1.1rem; margin-bottom: 0.4rem;">Playlists & Queue Management</h3>
+                    <p class="card-desc" style="font-size: 0.9rem;">Reorderable queue, favorite tracks, smart auto-generated playlists, and history tracking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deep Audio Experience & Settings Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Deep Audio Processing & Data Safety</h2>
+                <p class="section-subtitle">Complete control over your audio pipeline and local settings backup.</p>
+            </div>
+
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem;">
+                <div class="card" style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <img src="assets/images/audio-visualizer.png" alt="Audio Visualizer & Waveform Engine" style="width: 100%; border-radius: 12px; margin-bottom: 1rem; border: 1px solid var(--border-dark);" loading="lazy">
+                        <h3 class="card-title">Real-Time Visualizer Engine</h3>
+                        <p class="card-desc">Dynamic audio spectrum visualizer synchronized directly with 16-bit PCM playback for immersive visual feedback.</p>
+                    </div>
+                </div>
+
+                <div class="card" style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <img src="assets/images/settings-backup.png" alt="SAF Local Settings Backup & Restore" style="width: 100%; border-radius: 12px; margin-bottom: 1rem; border: 1px solid var(--border-dark);" loading="lazy">
+                        <h3 class="card-title">SAF Local Backup & Restore</h3>
+                        <p class="card-desc">4-button Storage Access Framework controls (Local Backup, Restore, Export JSON, Import JSON) keep your settings 100% portable.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Footer Section -->
+    <section class="section" style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(168, 85, 247, 0.15)); border-top: 1px solid var(--border-accent); text-align: center;">
+        <div class="container">
+            <h2 style="font-size: 2.2rem; font-weight: 800; margin-bottom: 1rem;">Experience MiniVibe Today</h2>
+            <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto 2rem; font-size: 1.1rem;">Download the official production release APK or Google Play App Bundle directly.</p>
+            <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                <a href="MiniVibe-Music-v1.0.1-release.apk" class="btn btn-primary" download>Download Release APK (v1.0.1)</a>
+                <a href="MiniVibe-Music-v1.0.1-release.aab" class="btn btn-secondary" download>Download Google Play AAB</a>
             </div>
         </div>
     </section>
