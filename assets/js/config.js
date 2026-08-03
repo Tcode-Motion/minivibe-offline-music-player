@@ -13,8 +13,8 @@ const MINIVIBE_CONFIG = {
     targetAndroidVersion: "Android 15 (Vanilla Ice Cream)",
     developer: "Tanmoy Majumder",
     contactEmail: "majumdertanmoy510@gmail.com",
-    githubRepoUrl: "https://github.com/Tcode-Motion/Aurora-Music-Player",
-    githubReleasesUrl: "https://github.com/Tcode-Motion/Aurora-Music-Player/releases",
+    githubRepoUrl: "https://github.com/Tcode-Motion/minivibe-offline-music-player",
+    githubReleasesUrl: "https://github.com/Tcode-Motion/minivibe-offline-music-player/releases",
     websiteRepoUrl: "https://github.com/Tcode-Motion/minivibe-offline-music-player",
     playStoreUrl: "NOT_YET_PUBLISHED", // Set to actual Play Store URL when live
     baseUrl: "https://tcode-motion.github.io/minivibe-offline-music-player",

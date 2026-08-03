@@ -3,13 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy — MiniVibe: Offline Music Player</title>
-    <meta name="description" content="Official Privacy Policy for MiniVibe: Offline Music Player (com.minivibe.music). Learn how we handle local data, non-PII Firebase analytics, and AdMob integration.">
-    <link rel="canonical" href="https://tcode-motion.github.io/minivibe-music-website/privacy/">
-    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+    <title>Privacy Policy | MiniVibe: Offline Music Player</title>
+    <meta name="description" content="Official Privacy Policy for MiniVibe: Offline Music Player (com.minivibe.music). Learn how your local music data, permissions, Firebase diagnostics, and AdMob privacy are handled.">
+    <link rel="canonical" href="https://tcode-motion.github.io/minivibe-offline-music-player/privacy/">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tcode-motion.github.io/minivibe-offline-music-player/privacy/">
+    <meta property="og:title" content="Privacy Policy | MiniVibe: Offline Music Player">
+    <meta property="og:description" content="Official Privacy Policy for MiniVibe: Offline Music Player (com.minivibe.music). Transparent disclosures on local music storage, permissions, Firebase diagnostics, and AdMob privacy.">
+    <meta property="og:image" content="https://tcode-motion.github.io/minivibe-offline-music-player/assets/images/og-image.png">
+
+    <!-- Styles & Fonts -->
     <link rel="stylesheet" href="../assets/css/style.css">
-    <script src="../assets/js/config.js"></script>
-    <script src="../assets/js/main.js" defer></script>
+    <link rel="icon" type="image/png" href="../assets/images/logo.png">
+    
+    <script defer src="../assets/js/config.js"></script>
+    <script defer src="../assets/js/main.js"></script>
 </head>
 <body>
     <nav class="navbar" role="navigation" aria-label="Main Navigation">
@@ -31,55 +41,289 @@
         </div>
     </nav>
 
-    <header class="hero" style="padding: 140px 0 60px;">
+    <header class="hero" style="padding: 140px 0 50px;">
         <div class="container">
             <h1 class="hero-title">Privacy Policy</h1>
-            <p class="hero-subtitle">Effective Date: August 3, 2026 • Application: MiniVibe (com.minivibe.music)</p>
+            <p class="hero-subtitle">Last Updated & Effective Date: August 3, 2026 • Application: MiniVibe: Offline Music Player (com.minivibe.music)</p>
+            <p style="color: var(--text-muted); max-width: 700px; margin: 1rem auto 0;">Developer: Tanmoy Majumder • Contact: <a href="mailto:majumdertanmoy510@gmail.com" class="js-contact-email" style="color: var(--color-primary-light);">majumdertanmoy510@gmail.com</a></p>
         </div>
     </header>
 
     <section class="section">
-        <div class="container" style="max-width: 850px; line-height: 1.8;">
-            <div class="card" style="margin-bottom: 2rem;">
-                <h2 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1rem;">1. Introduction</h2>
+        <div class="container" style="max-width: 900px; line-height: 1.8;">
+            
+            <!-- Table of Contents -->
+            <div class="card" style="margin-bottom: 2.5rem; background: var(--bg-card); border-left: 4px solid var(--color-primary-light);">
+                <h2 style="font-size: 1.3rem; font-weight: 800; margin-bottom: 1rem; color: var(--color-primary-light);">Table of Contents</h2>
+                <ol style="margin-left: 1.5rem; color: var(--text-muted); font-size: 0.95rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.5rem 1.5rem;">
+                    <li><a href="#intro" style="color: var(--text-main); text-decoration: none;">1. Introduction</a></li>
+                    <li><a href="#local-data" style="color: var(--text-main); text-decoration: none;">2. Information Processed Locally</a></li>
+                    <li><a href="#permissions" style="color: var(--text-main); text-decoration: none;">3. Media & Storage Permissions</a></li>
+                    <li><a href="#firebase-analytics" style="color: var(--text-main); text-decoration: none;">4. Firebase Analytics</a></li>
+                    <li><a href="#crashlytics" style="color: var(--text-main); text-decoration: none;">5. Firebase Crashlytics</a></li>
+                    <li><a href="#performance" style="color: var(--text-main); text-decoration: none;">6. Performance Monitoring</a></li>
+                    <li><a href="#fcm" style="color: var(--text-main); text-decoration: none;">7. Firebase Cloud Messaging</a></li>
+                    <li><a href="#app-check" style="color: var(--text-main); text-decoration: none;">8. Firebase App Check</a></li>
+                    <li><a href="#remote-config" style="color: var(--text-main); text-decoration: none;">9. Firebase Remote Config</a></li>
+                    <li><a href="#admob" style="color: var(--text-main); text-decoration: none;">10. Advertising & Google AdMob</a></li>
+                    <li><a href="#offline-playback" style="color: var(--text-main); text-decoration: none;">11. Offline Functionality</a></li>
+                    <li><a href="#lyrics" style="color: var(--text-main); text-decoration: none;">12. Local Lyrics (.LRC)</a></li>
+                    <li><a href="#bluetooth" style="color: var(--text-main); text-decoration: none;">13. Bluetooth & Media Controls</a></li>
+                    <li><a href="#background-service" style="color: var(--text-main); text-decoration: none;">14. Background Playback Service</a></li>
+                    <li><a href="#data-sharing" style="color: var(--text-main); text-decoration: none;">15. Data Sharing Disclosures</a></li>
+                    <li><a href="#data-retention" style="color: var(--text-main); text-decoration: none;">16. Data Retention</a></li>
+                    <li><a href="#data-deletion" style="color: var(--text-main); text-decoration: none;">17. Data Deletion & User Controls</a></li>
+                    <li><a href="#children" style="color: var(--text-main); text-decoration: none;">18. Children's Privacy</a></li>
+                    <li><a href="#security" style="color: var(--text-main); text-decoration: none;">19. Security Measures</a></li>
+                    <li><a href="#third-parties" style="color: var(--text-main); text-decoration: none;">20. Third-Party Services List</a></li>
+                    <li><a href="#choices" style="color: var(--text-main); text-decoration: none;">21. Your Privacy Choices</a></li>
+                    <li><a href="#changes" style="color: var(--text-main); text-decoration: none;">22. Changes to This Policy</a></li>
+                    <li><a href="#contact" style="color: var(--text-main); text-decoration: none;">23. Developer Contact</a></li>
+                </ol>
+            </div>
+
+            <!-- 1. Introduction -->
+            <div id="intro" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">1. Introduction</h2>
                 <p style="color: var(--text-muted);">
                     Tanmoy Majumder ("we", "our", or "us") operates the <strong>MiniVibe: Offline Music Player</strong> mobile application (package <code>com.minivibe.music</code>). We respect your privacy and are committed to protecting your personal information. This Privacy Policy explains our data practices when you use MiniVibe.
                 </p>
-            </div>
-
-            <div class="card" style="margin-bottom: 2rem;">
-                <h2 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1rem;">2. Local Audio & Media Files</h2>
-                <p style="color: var(--text-muted);">
-                    MiniVibe is an offline-first local music player. Your audio files, track metadata, album artwork, lyrics (`.lrc` files), playlists, and listening statistics remain strictly stored on your local device storage inside a local Room SQLite database (`app_database`). <strong>We never upload, scan, or transmit your audio files or personal music metadata to external servers.</strong>
+                <p style="color: var(--text-muted); margin-top: 0.75rem;">
+                    MiniVibe is designed primarily as an offline music player for music stored locally on your Android device. Your locally stored music files, audio metadata, playlists, lyrics, and equalization preferences are processed on-device.
                 </p>
             </div>
 
-            <div class="card" style="margin-bottom: 2rem;">
-                <h2 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1rem;">3. Firebase & Non-PII Diagnostics</h2>
-                <p style="color: var(--text-muted); margin-bottom: 1rem;">
-                    MiniVibe integrates Google Firebase SDKs (Analytics and Crashlytics) exclusively for stability diagnostic monitoring and anonymous usage metrics:
+            <!-- 2. Local Data -->
+            <div id="local-data" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">2. Information Stored and Processed Locally</h2>
+                <p style="color: var(--text-muted);">
+                    MiniVibe accesses and processes locally stored music files and related library information on your device inside a local Room SQLite database (<code>app_database</code>). This includes:
+                </p>
+                <ul style="list-style: disc; margin-left: 1.5rem; color: var(--text-muted); margin-top: 0.5rem;">
+                    <li><strong>Audio Files & Metadata:</strong> Track titles, artist names, album titles, genre, duration, bitrates, file formats (MP3, FLAC, AAC, WAV, OGG, M4A), and album artwork.</li>
+                    <li><strong>Playlists & History:</strong> Custom user playlists, recently played tracks, play counts, queue positions, and favorite tracks.</li>
+                    <li><strong>Audio Preferences:</strong> 10-band equalizer gain levels, bass boost levels, virtualizer settings, and DSP pre-amp presets.</li>
+                    <li><strong>Local Lyrics:</strong> Embedded ID3 tags and standalone synchronized <code>.lrc</code> lyric files stored alongside audio tracks.</li>
+                </ul>
+                <p style="color: var(--text-muted); margin-top: 0.75rem;">
+                    <strong>Crucial Guarantee:</strong> MiniVibe is designed to process your local music library on your device. Your locally stored music files and personal music-library information are not uploaded to MiniVibe's servers or any third-party remote storage.
+                </p>
+            </div>
+
+            <!-- 3. Permissions -->
+            <div id="permissions" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">3. Media & Storage Permissions</h2>
+                <p style="color: var(--text-muted);">
+                    To provide local playback, MiniVibe requests explicit Android system permissions:
+                </p>
+                <ul style="list-style: disc; margin-left: 1.5rem; color: var(--text-muted); margin-top: 0.5rem;">
+                    <li><strong>Android 13+ (API 33+):</strong> Requests <code>READ_MEDIA_AUDIO</code> permission to query local music files via Android MediaStore.</li>
+                    <li><strong>Android 12 and earlier:</strong> Requests <code>READ_EXTERNAL_STORAGE</code> permission to discover and index audio files.</li>
+                    <li><strong>Notifications:</strong> Requests <code>POST_NOTIFICATIONS</code> on Android 13+ to display media controls (Play, Pause, Skip, Track Title, Cover Art) in the system notification shade.</li>
+                </ul>
+                <p style="color: var(--text-muted); margin-top: 0.75rem;">
+                    MiniVibe does not access photos, videos, contacts, camera, location, or personal documents. You can manage or revoke these permissions at any time via Android System Settings.
+                </p>
+            </div>
+
+            <!-- 4. Firebase Analytics -->
+            <div id="firebase-analytics" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">4. Firebase Analytics</h2>
+                <p style="color: var(--text-muted);">
+                    MiniVibe integrates Google Firebase Analytics to collect anonymous application usage metrics to help us optimize performance and UI design.
+                </p>
+                <p style="color: var(--text-muted); margin-top: 0.5rem;">
+                    <strong>Collected Anonymous Events:</strong>
                 </p>
                 <ul style="list-style: disc; margin-left: 1.5rem; color: var(--text-muted);">
-                    <li><strong>Firebase Crashlytics:</strong> Collects anonymous stack traces, device model names, and OS versions when an application crash occurs. No PII, track names, or file paths are included.</li>
-                    <li><strong>Firebase Analytics:</strong> Tracks anonymous aggregations (such as playback session duration buckets or UI button interactions). No song titles, file paths, artist names, or search queries are ever logged. You can opt out of analytics at any time inside MiniVibe Settings.</li>
-                    <li><strong>FCM Registration Tokens:</strong> Registration tokens are used strictly for delivering app announcements and are never linked to personal identity or exposed in telemetry.</li>
+                    <li>Application open and session duration buckets</li>
+                    <li>Library scan completed/failed counts</li>
+                    <li>UI screen navigation (e.g., opening Equalizer or Lyrics view)</li>
+                    <li>Feature toggles (e.g., enabling Crossfade or dark mode)</li>
+                </ul>
+                <p style="color: var(--text-muted); margin-top: 0.75rem;">
+                    <strong>Strictly Excluded Items:</strong> Song titles, artist names, album titles, search query text, playlist names, local file paths, URIs, and lyrics contents are <strong>never</strong> logged into analytics. You can opt out of analytics at any time in MiniVibe Settings.
+                </p>
+            </div>
+
+            <!-- 5. Crashlytics -->
+            <div id="crashlytics" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">5. Firebase Crashlytics</h2>
+                <p style="color: var(--text-muted);">
+                    We use Firebase Crashlytics to monitor application stability and resolve crashes promptly. When a crash occurs, Crashlytics automatically collects technical diagnostic data, including:
+                </p>
+                <ul style="list-style: disc; margin-left: 1.5rem; color: var(--text-muted); margin-top: 0.5rem;">
+                    <li>Stack traces and code line exception logs</li>
+                    <li>Device model name, CPU architecture, and total RAM</li>
+                    <li>Android OS version and battery level at the time of crash</li>
+                    <li>MiniVibe app version code and build variant</li>
+                </ul>
+                <p style="color: var(--text-muted); margin-top: 0.75rem;">
+                    Crash reports contain no personal identifiers, song titles, or file paths.
+                </p>
+            </div>
+
+            <!-- 6. Performance Monitoring -->
+            <div id="performance" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">6. Firebase Performance Monitoring</h2>
+                <p style="color: var(--text-muted);">
+                    Firebase Performance Monitoring measures app startup time, database query latency for local indexing, and UI rendering performance. This technical telemetry is aggregated anonymously to ensure fast, fluid 60 FPS playback performance on low-end and high-end Android devices alike.
+                </p>
+            </div>
+
+            <!-- 7. FCM -->
+            <div id="fcm" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">7. Firebase Cloud Messaging (FCM)</h2>
+                <p style="color: var(--text-muted);">
+                    MiniVibe includes Firebase Cloud Messaging to send optional push notifications regarding major version releases, critical security updates, and app news. FCM uses an anonymous device registration token generated by Google Play Services. These tokens are used solely to deliver notifications and are never linked to personal identity or sold.
+                </p>
+            </div>
+
+            <!-- 8. App Check -->
+            <div id="app-check" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">8. Firebase App Check</h2>
+                <p style="color: var(--text-muted);">
+                    Firebase App Check may be used to verify that requests to backend telemetry and remote configuration originate from authentic, un-tampered MiniVibe app builds installed from Google Play.
+                </p>
+            </div>
+
+            <!-- 9. Remote Config -->
+            <div id="remote-config" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">9. Firebase Remote Config</h2>
+                <p style="color: var(--text-muted);">
+                    MiniVibe uses Firebase Remote Config to dynamically update non-sensitive app settings (such as feature flags or minimum recommended version alerts) without requiring a full app reinstall. Remote Config retrieves static parameters and does not track personal data.
+                </p>
+            </div>
+
+            <!-- 10. Advertising & AdMob -->
+            <div id="admob" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">10. Advertising & Google AdMob</h2>
+                <p style="color: var(--text-muted);">
+                    MiniVibe integrates Google Mobile Ads (AdMob) to support free app availability. AdMob may process non-sensitive device data (such as Google Advertising ID, IP address for general geolocation, and ad interaction metrics) in compliance with Google Play Developer Policies.
+                </p>
+                <p style="color: var(--text-muted); margin-top: 0.75rem;">
+                    <strong>Ad Placement Boundaries:</strong> Ads are confined strictly to secondary navigation screens (Library lists, Search, Playlists). Ads are <strong>never</strong> displayed inside the Now Playing screen, playback controls, lyrics viewer, or equalizer interface, ensuring zero interruption to your audio listening experience.
+                </p>
+            </div>
+
+            <!-- 11. Offline Functionality -->
+            <div id="offline-playback" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">11. Offline Functionality</h2>
+                <p style="color: var(--text-muted);">
+                    MiniVibe is fully operational without an internet connection. Core features—including local music scanning, MP3/FLAC playback, 10-band equalizer tuning, LRC lyrics display, and playlist creation—work 100% offline. Network connectivity is utilized only for optional cloud services such as AdMob ad delivery, FCM announcements, and Firebase diagnostics.
+                </p>
+            </div>
+
+            <!-- 12. Lyrics -->
+            <div id="lyrics" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">12. Local Lyrics (.LRC)</h2>
+                <p style="color: var(--text-muted);">
+                    MiniVibe parses synchronized lyrics directly from embedded ID3 tags or local <code>.lrc</code> text files stored on your device. MiniVibe does not transmit, upload, or scrape lyrics from external web servers.
+                </p>
+            </div>
+
+            <!-- 13. Bluetooth -->
+            <div id="bluetooth" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">13. Bluetooth & Media Controls</h2>
+                <p style="color: var(--text-muted);">
+                    MiniVibe registers standard Android <code>MediaSession</code> callbacks to respond to media button events from Bluetooth headsets, wired headphones, smartwatches, and Android Auto car head units (Play, Pause, Next, Previous). No personal audio data or Bluetooth device identifiers are stored or shared.
+                </p>
+            </div>
+
+            <!-- 14. Background Service -->
+            <div id="background-service" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">14. Background Playback Service</h2>
+                <p style="color: var(--text-muted);">
+                    MiniVibe runs an Android Foreground Service with an active persistent media notification during playback. This allows continuous high-fidelity audio output when the app is minimized or when your screen is locked.
+                </p>
+            </div>
+
+            <!-- 15. Data Sharing -->
+            <div id="data-sharing" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">15. Data Sharing Disclosures</h2>
+                <p style="color: var(--text-muted);">
+                    We do not sell, rent, or trade your personal data. Anonymous diagnostic telemetry and advertising metrics are processed exclusively through Google Firebase and Google AdMob under Google's strict data protection terms.
+                </p>
+            </div>
+
+            <!-- 16. Data Retention -->
+            <div id="data-retention" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">16. Data Retention</h2>
+                <p style="color: var(--text-muted);">
+                    Information stored locally (playlists, playback history, equalizer presets) remains on your device until you clear app data, uninstall MiniVibe, or delete the files. Third-party telemetry data is retained by Firebase/AdMob in accordance with standard Google retention policies (typically 2 to 14 months for aggregated reporting).
+                </p>
+            </div>
+
+            <!-- 17. Data Deletion -->
+            <div id="data-deletion" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">17. Data Deletion & User Controls</h2>
+                <p style="color: var(--text-muted);">
+                    You have complete control over your data:
+                </p>
+                <ul style="list-style: disc; margin-left: 1.5rem; color: var(--text-muted); margin-top: 0.5rem;">
+                    <li><strong>Clear Local App Data:</strong> Go to Android Settings → Apps → MiniVibe → Storage → Clear Data to instantly wipe all local playlists, history, and preferences.</li>
+                    <li><strong>Opt-Out of Analytics:</strong> Toggle off "Usage & Diagnostic Telemetry" inside MiniVibe App Settings.</li>
+                    <li><strong>Reset Advertising ID:</strong> Reset or delete your Android Advertising ID via Android Settings → Privacy → Ads.</li>
                 </ul>
             </div>
 
-            <div class="card" style="margin-bottom: 2rem;">
-                <h2 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1rem;">4. AdMob Advertising</h2>
+            <!-- 18. Children's Privacy -->
+            <div id="children" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">18. Children's Privacy</h2>
                 <p style="color: var(--text-muted);">
-                    MiniVibe integrates Google Mobile Ads (AdMob) to serve banner and native advertisements on secondary browsing screens (Library, Search, Playlists). AdMob may process non-sensitive device identifiers (such as Advertising ID) to serve relevant ads in compliance with Google Play Developer Policies. AdMob is completely isolated from music playback and playback controls.
+                    MiniVibe is a general-audience local utility player and does not knowingly collect personal identifiable information from children under 13. If you believe child data has been inadvertently processed via third-party SDKs, please contact us immediately for removal.
                 </p>
             </div>
 
-            <div class="card" style="margin-bottom: 2rem;">
-                <h2 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1rem;">5. Contact Information</h2>
+            <!-- 19. Security -->
+            <div id="security" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">19. Security Measures</h2>
                 <p style="color: var(--text-muted);">
-                    For privacy inquiries or data practice questions, contact developer Tanmoy Majumder at:<br>
-                    <strong>Email:</strong> <a href="mailto:majumdertanmoy510@gmail.com">majumdertanmoy510@gmail.com</a>
+                    We implement industry-standard security safeguards. All network communications with Firebase and AdMob utilize TLS 1.3 HTTPS encryption. Local databases are protected within Android's sandboxed application storage space.
                 </p>
             </div>
+
+            <!-- 20. Third-Party Services List -->
+            <div id="third-parties" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">20. Third-Party Services List</h2>
+                <p style="color: var(--text-muted);">
+                    MiniVibe relies on the following verified Google SDK services:
+                </p>
+                <ul style="list-style: disc; margin-left: 1.5rem; color: var(--text-muted); margin-top: 0.5rem;">
+                    <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener" style="color: var(--color-primary-light);">Google Privacy Policy</a></li>
+                    <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener" style="color: var(--color-primary-light);">Firebase Privacy & Security Documentation</a></li>
+                    <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener" style="color: var(--color-primary-light);">Google AdMob & Ads Policies</a></li>
+                </ul>
+            </div>
+
+            <!-- 21. Your Privacy Choices -->
+            <div id="choices" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">21. Your Privacy Choices</h2>
+                <p style="color: var(--text-muted);">
+                    Depending on your jurisdiction (e.g., GDPR, CCPA/CPRA), you have rights to access, restrict, or opt-out of data processing. You may exercise these choices via Android settings or by contacting the developer directly.
+                </p>
+            </div>
+
+            <!-- 22. Changes -->
+            <div id="changes" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">22. Changes to This Privacy Policy</h2>
+                <p style="color: var(--text-muted);">
+                    We may update this Privacy Policy to reflect app updates or legal requirement changes. Updated versions will be posted on this page with a revised "Last Updated" date.
+                </p>
+            </div>
+
+            <!-- 23. Contact -->
+            <div id="contact" class="card" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1rem;">23. Developer Contact</h2>
+                <p style="color: var(--text-muted);">
+                    If you have questions or concerns regarding this Privacy Policy or MiniVibe's data practices, please contact developer <strong>Tanmoy Majumder</strong> at:
+                </p>
+                <p style="color: var(--text-main); font-weight: 700; margin-top: 0.5rem;">
+                    Email: <a href="mailto:majumdertanmoy510@gmail.com" class="js-contact-email" style="color: var(--color-primary-light);">majumdertanmoy510@gmail.com</a><br>
+                    Application: MiniVibe: Offline Music Player (<code>com.minivibe.music</code>)
+                </p>
+            </div>
+
         </div>
     </section>
 
