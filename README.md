@@ -1,6 +1,6 @@
 # MiniVibe: Offline Music Player
 
-[![Release](https://img.shields.io/badge/Release-v1.0.1%20Stable-indigo.svg)](https://github.com/Tcode-Motion/minivibe-offline-music-player/releases)
+[![Release](https://img.shields.io/badge/Release-v1.0.7%20Stable-indigo.svg)](RELEASE_NOTES.md)
 [![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B-green.svg)](https://developer.android.com)
 [![Website](https://img.shields.io/badge/Website-Live-blue.svg)](https://tcode-motion.github.io/minivibe-offline-music-player/)
 
@@ -22,8 +22,11 @@ MiniVibe is a modern, high-performance offline music player for Android built sp
 
 ## 📥 Direct Downloads & Release Artifacts
 
-- 📱 **Signed Release APK**: [MiniVibe-Music-v1.0.1-release.apk](MiniVibe-Music-v1.0.1-release.apk) (~10.6 MB)
-- 📦 **Google Play App Bundle (AAB)**: [MiniVibe-Music-v1.0.1-release.aab](MiniVibe-Music-v1.0.1-release.aab) (~19.5 MB)
+- **Signed Release APK (direct install)**: [MiniVibe-Music-v1.0.7-release.apk](MiniVibe-Music-v1.0.7-release.apk) (about 10.4 MB)
+- **Google Play App Bundle (AAB)**: [MiniVibe-Music-v1.0.7-release.aab](MiniVibe-Music-v1.0.7-release.aab) (about 18.4 MB). This file is for Google Play upload, not for direct install on a phone.
+- **What changed in v1.0.7**: see [RELEASE_NOTES.md](RELEASE_NOTES.md).
+
+Older builds in this repository are kept for reference. New users should install the v1.0.7 APK above, or get MiniVibe from Google Play.
 
 ---
 
@@ -42,12 +45,12 @@ MiniVibe is a modern, high-performance offline music player for Android built sp
 ## 🔑 Specifications
 
 - **Package Name**: `com.minivibe.music`
-- **Version Code**: `1`
-- **Version Name**: `1.0.0 (Arctic Stable)`
+- **Version Code**: `9`
+- **Version Name**: `1.0.7`
 - **Minimum Android**: Android 7.0 (Nougat / API 24)
-- **Target Android**: Android 15 (API 35)
+- **Target Android**: API 36
 - **Developer**: Tanmoy Majumder ([majumdertanmoy510@gmail.com](mailto:majumdertanmoy510@gmail.com))
-- **Source Code Repository**: [Tcode-Motion/Aurora-Music-Player](https://github.com/Tcode-Motion/Aurora-Music-Player)
+- **Repository Scope**: This repository holds the MiniVibe website, release notes, screenshots and signed release files. The app source code is not published in this repository.
 
 ---
 
